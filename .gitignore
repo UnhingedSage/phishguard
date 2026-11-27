@@ -3,3 +3,13 @@ __pycache__/
 .env
 *.joblib
 java/out/
+#Large training datasets
+data/Balanced_Dataset.csv
+data/clean_v3_dataset.csvdata/external_validation/
+data/external_validation/
+data/augmentation/raw/
+data/augmentation/processed/
+
+# V6 datasets
+/data/v6/raw/
+/data/v6/processed/

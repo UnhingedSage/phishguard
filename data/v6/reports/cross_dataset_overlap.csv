@@ -1,0 +1,11 @@
+dataset_a,dataset_b,shared_bodies,shared_templates
+CEAS_08,Enron,1,1
+CEAS_08,Nazario,0,0
+CEAS_08,Nigerian_Fraud,0,0
+CEAS_08,SpamAssasin,0,1
+Enron,Nazario,2,2
+Enron,Nigerian_Fraud,0,0
+Enron,SpamAssasin,3,3
+Nazario,Nigerian_Fraud,0,0
+Nazario,SpamAssasin,0,0
+Nigerian_Fraud,SpamAssasin,0,0

@@ -1,0 +1,6 @@
+dataset,unique_bodies,shared_with_original,overlap_percent
+CEAS_08,38359,36308,94.6531452853307
+Enron,29360,27449,93.49114441416894
+Nazario,1526,1526,100.0
+Nigerian_Fraud,3270,3270,100.0
+SpamAssasin,5784,5340,92.32365145228216

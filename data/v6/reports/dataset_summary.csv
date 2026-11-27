@@ -1,0 +1,6 @@
+dataset,total_rows,valid_rows,exact_duplicates,normalized_duplicates,unique_templates,largest_template,body_label_conflicts,template_label_conflicts,median_words,url_share,metadata_columns
+CEAS_08.csv,39154,39154,0,795,30388,986,0,1,89.0,0.6817438831281606,"sender, receiver, date, subject, urls"
+Enron.csv,29767,29767,0,407,28147,449,0,1,150.0,0.0,subject
+Nazario.csv,1565,1563,0,37,1494,5,0,0,104.0,0.16506717850287908,"sender, receiver, date, subject, urls"
+Nigerian_Fraud.csv,3332,3331,0,61,3230,4,0,0,430.0,0.3677574302011408,"sender, receiver, date, subject, urls"
+SpamAssasin.csv,5809,5807,0,23,5676,10,0,1,154.0,0.7938694678835888,"sender, receiver, date, subject, urls"
