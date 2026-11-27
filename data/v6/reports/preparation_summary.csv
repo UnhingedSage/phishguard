@@ -1,0 +1,7 @@
+dataset,emails,legitimate,phishing,templates
+complete_v6,37395,35870,1525,36907
+train,29916,28696,1220,29526
+validation,3739,3587,152,3690
+test,3740,3587,153,3691
+fraud_challenge,3270,0,3270,3230
+spam_challenge,36661,0,36661,28789

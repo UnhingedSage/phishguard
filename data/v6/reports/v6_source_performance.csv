@@ -1,0 +1,17 @@
+model,source,emails,legitimate,phishing,fpr,recall
+v6a_logistic,CEAS_08,1723,1723,0,0.0046430644225188625,
+v6a_logistic,Enron,1473,1473,0,0.0013577732518669382,
+v6a_logistic,Nazario,152,0,152,,0.9868421052631579
+v6a_logistic,SpamAssasin,391,391,0,0.0,
+v6b_word_svm,CEAS_08,1723,1723,0,0.0,
+v6b_word_svm,Enron,1473,1473,0,0.0,
+v6b_word_svm,Nazario,152,0,152,,0.9868421052631579
+v6b_word_svm,SpamAssasin,391,391,0,0.0,
+v6c_character_svm,CEAS_08,1723,1723,0,0.0,
+v6c_character_svm,Enron,1473,1473,0,0.0,
+v6c_character_svm,Nazario,152,0,152,,0.9868421052631579
+v6c_character_svm,SpamAssasin,391,391,0,0.0,
+v6d_random_forest,CEAS_08,1723,1723,0,0.02959953569355775,
+v6d_random_forest,Enron,1473,1473,0,0.0,
+v6d_random_forest,Nazario,152,0,152,,0.8947368421052632
+v6d_random_forest,SpamAssasin,391,391,0,0.005115089514066497,

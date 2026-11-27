@@ -1,0 +1,9 @@
+model,dataset,emails,flagged,not_flagged,flag_rate
+v6a_logistic,fraud_challenge,3270,188,3082,0.05749235474006116
+v6a_logistic,spam_challenge,36661,981,35680,0.02675868088704618
+v6b_word_svm,fraud_challenge,3270,182,3088,0.05565749235474006
+v6b_word_svm,spam_challenge,36661,686,35975,0.018711982760972152
+v6c_character_svm,fraud_challenge,3270,918,2352,0.28073394495412846
+v6c_character_svm,spam_challenge,36661,500,36161,0.013638471400125474
+v6d_random_forest,fraud_challenge,3270,695,2575,0.21253822629969418
+v6d_random_forest,spam_challenge,36661,4109,32552,0.11208095796623115

@@ -1,15 +1,30 @@
+# Python environment and cache
 .venv/
 __pycache__/
-.env
-*.joblib
-java/out/
-#Large training datasets
-data/Balanced_Dataset.csv
-data/clean_v3_dataset.csvdata/external_validation/
-data/external_validation/
-data/augmentation/raw/
-data/augmentation/processed/
+*.pyc
 
+# Java compiled files
+java/out/
+*.class
+
+# Trained models
+*.joblib
+*.pkl
+
+# Large datasets
+/data/Balanced_Dataset.csv
+/data/clean_v3_dataset.csv
+/data/v3_splits/
+/data/Phishing_validation_emails.csv
+/data/external_validation/
+
+# Private email data
+/data/augmentation/raw/
+/data/augmentation/processed/
+
+# V6 datasets
+/data/v6/raw/
+/data/v6/processed/
 # V6 datasets
 /data/v6/raw/
 /data/v6/processed/
