@@ -38,3 +38,11 @@ java/out/
 
 /data/evaluation/processed/
 .venv_old/
+
+# Local research datasets
+/data/additional_training_emails.csv
+/data/clean_validation_emails.csv
+/data/emails.csv
+/data/augmentation/
+/data/evaluation/reports/pilot_metrics.csv
+/data/v7/reports/source_summary.csv
