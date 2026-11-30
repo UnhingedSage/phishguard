@@ -1,0 +1,3 @@
+cohort,mode,n,alerts,findings,mean_rule_ms,ml_available
+controlled,body,40,0,0,0.147,40
+controlled,full,40,32,48,1.02,40

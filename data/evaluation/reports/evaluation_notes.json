@@ -1,0 +1,16 @@
+{
+  "source_commit": "799bae3",
+  "synthetic_count": 40,
+  "real_requested": false,
+  "overlap_sources": [],
+  "errors": {},
+  "excluded_overlap": 0,
+  "limitations": [
+    "Controlled fixtures are not detection accuracy.",
+    "Real folder labels are user supplied and unverified.",
+    "Overlap audit is partial, not semantic or source-level independence.",
+    "Body is parser-extracted text, including HTML visible text.",
+    "ML does not affect assessment.",
+    "Rule timing excludes parsing and ML."
+  ]
+}

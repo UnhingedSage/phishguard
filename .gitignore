@@ -33,3 +33,7 @@ java/out/
 /data/v7/raw/
 /data/v7/processed/
 /data/v7/holdout/
+
+/data/evaluation/raw/
+
+/data/evaluation/processed/
