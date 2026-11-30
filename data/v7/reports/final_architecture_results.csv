@@ -1,0 +1,2 @@
+emails,low_risk,suspicious,high_risk,green_legitimate,green_phishing,orange_legitimate,orange_phishing,red_legitimate,red_phishing,coverage,review_rate,selective_accuracy,red_precision,screening_recall,legitimate_alert_rate
+199,57,101,41,36,21,46,55,17,24,0.49246231155778897,0.507537688442211,0.6122448979591837,0.5853658536585366,0.79,0.6363636363636364

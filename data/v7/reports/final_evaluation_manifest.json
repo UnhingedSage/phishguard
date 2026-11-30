@@ -1,0 +1,31 @@
+{
+    "configuration": {
+        "engine_version": "1.0.0",
+        "architecture": "dual_classifier",
+        "primary_model": {
+            "name": "V5B Logistic Regression",
+            "path": "python/models/phishing_model_v5b.joblib",
+            "algorithm": "logistic_regression",
+            "threshold": 0.55,
+            "input": "body",
+            "score_type": "probability_estimate"
+        },
+        "secondary_model": {
+            "name": "V7B Linear SVM",
+            "path": "python/models/v7b_word_svm.joblib",
+            "algorithm": "linear_svm",
+            "threshold": 0.0,
+            "input": "subject_and_body",
+            "score_type": "decision_margin"
+        },
+        "decision_rules": {
+            "both_negative": "LOW_RISK",
+            "disagreement": "SUSPICIOUS",
+            "both_positive": "HIGH_RISK"
+        }
+    },
+    "configuration_sha256": "7038e36a6a49671321a7958b411c593a52d524ce7dd3c5cc0fcd6abf5338a611",
+    "primary_model_sha256": "4fd6f73dc714cd6287bad35c6841bdf80496cb8135724f01e11b182c5488ad51",
+    "secondary_model_sha256": "b8fc09b67beddea04b43420922209bd5e54075701e8c423f9d04f16dfefa3da3",
+    "holdout_manifest_sha256": "203ec120287b30ce0c5a481c77470b669ad749e12f689d65d55a59c5657a5184"
+}
