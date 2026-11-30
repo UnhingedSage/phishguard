@@ -37,3 +37,4 @@ java/out/
 /data/evaluation/raw/
 
 /data/evaluation/processed/
+.venv_old/

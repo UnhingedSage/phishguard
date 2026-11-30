@@ -99,3 +99,7 @@ Authentication headers are reported claims, not independently verified SPF/DKIM/
 ![PhishGuard Dashboard](docs/dashboard.png)
 
 *Analysis of a controlled email containing suspicious URL indicators.*
+
+## Research History
+
+See the [Research Archive](research/README.md) for historical experiments and the evolution of PhishGuard.
