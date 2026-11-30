@@ -1,0 +1,5 @@
+partition,emails,legitimate,phishing,spam,templates
+training_candidates,920,152,768,0,912
+temporal_holdout,199,99,100,0,199
+spam_holdout,188,0,0,188,184
+historical_spam,814,0,0,814,812

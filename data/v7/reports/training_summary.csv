@@ -1,0 +1,3 @@
+model,training_emails,training_seconds,model_size_mb
+v7a_logistic,30836,24.25872328999685,3.788238525390625
+v7b_word_svm,30836,23.340826783998637,4.16961669921875

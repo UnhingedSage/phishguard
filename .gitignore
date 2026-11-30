@@ -28,3 +28,8 @@ java/out/
 # V6 datasets
 /data/v6/raw/
 /data/v6/processed/
+
+# V7 datasets
+/data/v7/raw/
+/data/v7/processed/
+/data/v7/holdout/
