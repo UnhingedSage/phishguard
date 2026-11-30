@@ -37,6 +37,8 @@ class HTMLExtractor(HTMLParser):
 
 
 def parse_text(text, subject=''):
+    if len(text.encode('utf-8')) > MAX_BYTES:
+        raise ValueError('Text exceeds 20 MiB limit')
     return {'subject': subject, 'body': text, 'from': [], 'reply_to': [],
             'authentication': [], 'links': [{'url': u.rstrip('.,;)'), 'display': ''} for u in URL_PATTERN.findall(text)],
             'attachments': [], 'format': 'text', 'warnings': []}

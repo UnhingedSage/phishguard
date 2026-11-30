@@ -8,3 +8,4 @@ scikit-learn==1.9.1
 scipy==1.18.1
 threadpoolctl==3.7.0
 tzdata==2026.6
+tldextract==5.3.0
